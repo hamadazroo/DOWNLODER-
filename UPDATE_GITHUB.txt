@@ -1,0 +1,9 @@
+# تحديث GitHub مع ملفات النشر الجديدة
+
+# افتح PowerShell في مجلد المشروع ونفذ:
+
+git add .
+git commit -m "Add deployment configs for Railway and fix Vercel compatibility"
+git push
+
+# بعدها روح Railway!

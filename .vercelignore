@@ -1,0 +1,6 @@
+node_modules
+downloads
+yt-dlp.exe
+yt-dlp
+*.log
+.git
